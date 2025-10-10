@@ -1,0 +1,12 @@
+{
+  "birthdays": [
+    { "name": "Caelus", "date": "15.03", "year": 1995 },
+    { "name": "Lisa", "date": "22.07", "year": 1998 },
+    { "name": "Jane Doe", "date": "03.12", "year": 1990 }
+    { "name": "Ellen Joe", "date": "07.03", "year": 2000 }
+  ],
+  "notifications": {
+    "daysBeforeWarning": 7,
+    "enableYearOld": true
+  }
+}
