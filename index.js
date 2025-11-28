@@ -15,7 +15,7 @@ schedule(CRON_SCHEDULE, async () => {
   await checkBirthdays();
 });
 
-if (CHECK_ON_START === "true") {
+if (CHECK_ON_START) {
   print("Processing birthdays on startup...\n", "info");
   await checkBirthdays();
 }
